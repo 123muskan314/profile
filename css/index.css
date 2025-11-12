@@ -1,0 +1,430 @@
+
+/*Template Css Section*/
+
+
+body {
+	margin: 0px;
+	padding: 0px;
+	font-family: cormorant garamond ;
+}
+#head
+{
+	display: flex;
+	justify-content:space-between;
+	padding: 15px;
+	background: #f1faee;
+	width: 96.4vw;
+	height: 40px;
+		
+
+}
+.heading h2
+{
+	padding:0 5px;
+	
+	margin:0px;
+	color: #283618;
+	
+	
+}
+.list1
+{
+	
+	
+	
+	width: 500px;
+	margin-right: 40px;	
+}
+
+.list1 ul
+{
+	list-style-type: none;
+	margin: 0px;
+	padding:10px;
+	justify-content: space-evenly;
+	display: flex;
+	
+
+}
+.list1 ul li a{
+	text-decoration: none;
+	color: black;
+	font-size:15px ;
+	padding: 0 25px;
+
+}
+.list1 ul li ul 
+{
+	display: none;
+	
+	padding: 5px;
+
+	
+}
+.list1 li li{
+	padding: 5px;
+}
+
+.list1 ul li:hover ul
+{
+	display: block;
+	position: absolute;
+	background: #f1faee;
+
+
+	
+}
+
+
+
+.list1 ul li a:hover
+{
+	color: black;
+
+}
+
+/* Banner Section Css Start */
+
+#home *
+{
+	padding: 10 px;
+	margin:  15px;
+}
+#home
+{
+	height: 100vh;
+	background: url("../images/bg5.jpg");
+	
+	background-size:100vw 100vh ;
+	display: flex;
+	
+	
+	
+}
+
+#home div 
+{
+	width: 600px;
+	margin-top:100px ;
+	height: 250px;
+	
+	
+}
+#home div h1
+{
+	font-size: 60px;
+	letter-spacing: 6px;
+
+	color: black;
+	 font-family:Yu Gothic Light;
+	
+
+	
+	
+		
+		
+}
+
+#home div p{
+	font-size: 20px;
+	color: black;
+	
+	
+}
+#home div button
+{
+	width: 150px;
+	height: 50px;
+	background:#f1faee;
+	color: #283618;
+	font-weight: 900;
+	
+}
+#home div button:hover
+{
+	background:black;
+	color: white;
+
+}
+
+/* product Section Css Start */
+
+
+#product
+{
+
+
+	height: 200vh;
+	background-size: 100vw 200vh;
+	
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	justify-content: space-evenly;
+	
+
+}
+
+
+#product h1
+{
+	
+	text-align: center;
+	font-size: 27px;
+
+	width: 80%;
+	padding: 20px;
+	color: #283618;
+	
+
+	
+	
+	
+}
+.pro{
+	width: 100%;
+
+	display: flex;
+	justify-content: space-evenly;
+	
+}
+
+.pro div
+{
+	height: 330px;
+	padding: 14px 15px;
+	width: 230px;
+	
+
+	
+
+}
+
+
+
+.pro div img
+{
+	height: 230px;
+	width: 230px;
+	border: 2px solid white;
+	transition: 0.5s;
+	overflow: hidden;
+	
+
+
+
+}
+.pro div img:hover
+{
+	border-radius: 50%;
+	transform: scale(1.1);
+	
+	
+	
+}
+.pro div button
+{
+	background:#f1faee ;
+	color: black;
+	border-radius: 20px 20px;
+	padding: 10px;
+	margin-left: 20px;
+	width: 200px;
+	transition: 0.2s;
+
+}
+.pro div button:hover
+{
+	background: black;
+	color: white;
+}
+#details
+{
+	height: 35vh;
+	background: #f1faee;
+	display: flex;
+	align-items: center;
+	justify-content: space-evenly;
+}
+#details *
+{
+	margin: 0px;
+	padding: 0px;
+}
+#details div 
+{
+	
+	width: 250px;
+
+}
+#details div img
+{
+	height: 50px;
+	width: 50px;
+	margin-left: 40px;
+}
+
+
+/* shop Section Css Start */
+
+#shop
+{
+	height: 100vh;
+	background-size: 100vw 100vh;
+	
+	
+
+}
+#shop h1
+{
+	text-align: center;
+	font-size: 29px;
+	
+	padding: 27px;
+	
+	
+
+
+	
+}
+.table
+{
+	
+	width: 360px;
+	height: 200px;
+	margin-left: 110px;
+
+	
+	border-spacing: 12px;
+	padding: 15px;
+}
+.table tr th{
+	font-size: 30px;
+}
+
+
+.table tr td img
+{
+	height: 200px;
+	width: 315px;
+	filter: grayscale(100%);
+	transition: .3s ease-in-out;
+
+	
+	
+	
+}
+.table tr td img:hover
+{
+	filter: grayscale(0);
+	
+}
+#gift{
+	height: 100vh;
+	display: flex;
+	justify-content: space-between;
+	background-size: 100vw 100vh;
+
+	
+
+}
+
+#gift div button{
+	width: 150px;
+	height: 50px;
+	background:#f1faee ;
+	color: #283618;
+	font-weight: bold;
+
+
+}
+#gift div button:hover
+{
+	background: black;
+	color: white;
+	
+}
+
+
+/* contect Section Css Start */
+
+#contect
+{
+	height:100vh;
+	background: #f8f9fa;
+	
+	background-size: 100vw 100vh;
+}
+#contect h1
+{
+	text-align: center;
+	font-size: 20px;
+	
+	padding: 20px;
+	
+
+}
+.contectPage
+{
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+}
+.contectPage div table
+{
+	width: 100%;
+
+	height: 400px;
+	border-spacing: 40px;
+}
+.contectPage2 form table
+{
+	padding: 20px	;
+}
+.contectPage2 form table input
+{
+	padding: 5px;
+	height: 40px;
+	width: 340px;
+	
+}
+
+.contectPage2 button
+{
+	width: 150px;
+	height: 50px;
+	background:#f1faee ;
+	color: #283618;
+	font-weight: 900;
+}
+.contectPage tr td
+{
+	font-size: 35px;
+}
+.contectPage2 form table button:active,
+{
+	background: black;
+	color: white;
+}
+#shopformen
+{
+	height: 80vh;
+	background: url("../images/probg.jpg");
+	background-size: 100vw 80vh;
+	display: flex;
+	flex-direction: column;
+}
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
